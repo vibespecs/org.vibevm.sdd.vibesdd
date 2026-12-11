@@ -1,6 +1,6 @@
 # VibeSDD
 
-Package `org.vibevm.sdd/vibesdd` version `1.0.15` keeps six ordinary workflows and two opt-in transitions. From vanilla or attached Spec Kit, open [speckit-to-vibesdd](skills/speckit-to-vibesdd/SKILL.md) to review one constitution principle or feature-qualified requirement for native import. From vanilla or attached OpenSpec, open [openspec-to-vibesdd](skills/openspec-to-vibesdd/SKILL.md). Read the pinned provider's card outside the target for a loader-free preview; installing, projecting or using the ordinary driver does not run it.
+Package `org.vibevm.sdd/vibesdd` version `1.0.16` keeps six ordinary workflows and two opt-in transitions. From vanilla or attached Spec Kit, open [speckit-to-vibesdd](skills/speckit-to-vibesdd/SKILL.md) to review one constitution principle or feature-qualified requirement for native import. From vanilla or attached OpenSpec, open [openspec-to-vibesdd](skills/openspec-to-vibesdd/SKILL.md). Read the pinned provider's card outside the target for a loader-free preview; installing, projecting or using the ordinary driver does not run it.
 
 For a status request, run `vibe workflow diagnose` from the consumer root. This is read-only and needs no session. Use the [vibesdd-inspect recipe](skills/vibesdd-inspect/references/report.md) for a change-level report. Stop here for inspection.
 

@@ -35,7 +35,7 @@ Work in the consumer root. Match the request to one row, then follow that destin
 **Explicit tracks only.** For bridge, upgrade or deslop use one stable, nonempty creation key for this request. From the consumer root (substitute the requested track and key):
 
 ```sh
-bash vibevm/vibedeps/org.vibevm.sdd.vibesdd/1.0.15/bootstrap/workflow-driver.sh bridge bridge-first
+bash vibevm/vibedeps/org.vibevm.sdd.vibesdd/1.0.16/bootstrap/workflow-driver.sh bridge bridge-first
 ```
 
 `VIBE_BIN` selects the engine. Without Bash, probe its `workflow {start,status,next,decide,diagnose} --help` verbs individually in order. At the first missing verb report `Unsupported workflow verb: VERB; use a capable binary.` After all probes succeed, run `vibe workflow diagnose`, then `vibe --json workflow start --track TRACK --creation-key KEY` once. The engine checks track capability before allocation. On `WF-UNSUPPORTED-TRACK`, return that diagnostic and the required `workflow start --track TRACK` capability. Stop on failure: no alternate engine, track, migration or manual session. Version numbers do not establish capability. Import and adopt previews never use this launcher or allocate a session.

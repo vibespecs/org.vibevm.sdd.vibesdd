@@ -139,7 +139,7 @@ class Graduation:
         manifest = tomllib.loads(committed(self.dst, self.base, 'vibe.toml').decode())
         deps = manifest['requires']['packages']
         need(any(k.split(':')[-1] in ENROLLED_VIBESDD for k in deps),
-             'missing qualified org.vibevm.sdd/vibesdd@=1.0.15 dependency')
+             'missing qualified org.vibevm.sdd/vibesdd@=1.0.16 dependency')
         self.project = manifest['project']['group'] + '/' + manifest['project']['name']
         self.pins = {'manifest': sha(safe(self.dst, 'vibe.toml').read_bytes()),
                      'lock': sha(committed(self.dst, self.base, 'vibe.lock')),

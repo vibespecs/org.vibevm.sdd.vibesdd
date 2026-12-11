@@ -3,7 +3,7 @@ name: speckit-to-vibesdd
 description: Preview a Spec Kit constitution and features; select one source-qualified norm at a time for reviewed native import.
 ---
 
-Open this card from the pinned `org.vibevm.sdd/vibesdd@=1.0.15` provider outside the target. An older pin without this entry cannot run it. Do not upgrade it implicitly. Vanilla and attached sources take the same route; no classic (`org.vibevm.sdd/speckit`) or enhanced (`org.vibevm.sdd/vibespeckit`) package, attach, detach, loader, or global configuration is needed to preview. Installation does not invoke graduation.
+Open this card from the pinned `org.vibevm.sdd/vibesdd@=1.0.16` provider outside the target. An older pin without this entry cannot run it. Do not upgrade it implicitly. Vanilla and attached sources take the same route; no classic (`org.vibevm.sdd/speckit`) or enhanced (`org.vibevm.sdd/vibespeckit`) package, attach, detach, loader, or global configuration is needed to preview. Installation does not invoke graduation.
 
 ### Read both trees before asking what to keep
 

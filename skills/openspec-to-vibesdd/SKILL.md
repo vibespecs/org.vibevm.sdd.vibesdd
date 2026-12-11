@@ -3,7 +3,7 @@ name: openspec-to-vibesdd
 description: "[Transition] Graduate a reviewed OpenSpec capability to its native writer."
 ---
 
-Use only on an explicit graduation request. This destination-owned entry in `org.vibevm.sdd/vibesdd@=1.0.15` accepts vanilla and attached OpenSpec (`org.vibevm.sdd/openspec`, `org.vibevm.sdd/vibeopenspec`) directly. Neither attach nor detach is a prerequisite. Older locks without this entry stay as they are: obtain the exact provider outside the target or report that it is unavailable. Installing or projecting a skill is not enrollment or consent.
+Use only on an explicit graduation request. This destination-owned entry in `org.vibevm.sdd/vibesdd@=1.0.16` accepts vanilla and attached OpenSpec (`org.vibevm.sdd/openspec`, `org.vibevm.sdd/vibeopenspec`) directly. Neither attach nor detach is a prerequisite. Older locks without this entry stay as they are: obtain the exact provider outside the target or report that it is unavailable. Installing or projecting a skill is not enrollment or consent.
 
 ### Preview before installation
 

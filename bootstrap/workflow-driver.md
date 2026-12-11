@@ -7,7 +7,7 @@ For import or adoption, run `vibe workflow diagnose` first. Once the owner selec
 To start a track with the shortcut, choose `bridge`, `upgrade` or `deslop` and a stable, nonempty creation key. Reuse that key for the same start. With Bash and Python 3, run:
 
 ```sh
-bash vibevm/vibedeps/org.vibevm.sdd.vibesdd/1.0.15/bootstrap/workflow-driver.sh bridge bridge-first
+bash vibevm/vibedeps/org.vibevm.sdd.vibesdd/1.0.16/bootstrap/workflow-driver.sh bridge bridge-first
 ```
 
 The helper uses `vibe` unless `VIBE_BIN` names another executable. It checks each required verb on that binary, then runs diagnose and asks start for the track exactly once. Start checks track support before allocating a session. A missing verb or track is a refusal, not an invitation to install a loader or create workflow files by hand.
